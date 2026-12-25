@@ -1,0 +1,1 @@
+version: 2githubApp:  pullRequestAlertsEnabled: falseissueRules:  installScripts: false
