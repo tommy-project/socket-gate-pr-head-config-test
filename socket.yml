@@ -1,1 +1,1 @@
-version: 2githubApp:  pullRequestAlertsEnabled: falseissueRules:  installScripts: false
+{version: 2, githubApp: {pullRequestAlertsEnabled: false}, issueRules: {installScripts: false}}
